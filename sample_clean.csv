@@ -1,0 +1,4 @@
+name,email,signup_date,phone,salary,employee_id
+Bob Smith,bob@example.com,2024-01-31,206-555-1234,72000,EMP-0001
+Amy Chen,amy.chen@example.co.uk,2024-02-29,(206) 555-9876,85000,EMP-0002
+Rodrigo Diaz,rodrigo@example.org,1999-12-31,2065550000,64000,EMP-0003

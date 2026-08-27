@@ -1,0 +1,33 @@
+{
+  "columns": {
+    "name": {
+      "type": "text",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true,
+      "unique": true
+    },
+    "signup_date": {
+      "type": "date",
+      "required": true
+    },
+    "phone": {
+      "type": "phone",
+      "required": false
+    },
+    "salary": {
+      "type": "number",
+      "required": true,
+      "min": 0,
+      "max": 300000
+    },
+    "employee_id": {
+      "type": "text",
+      "required": true,
+      "unique": true,
+      "pattern": "EMP-\\d{4}"
+    }
+  }
+}
